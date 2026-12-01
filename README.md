@@ -32,13 +32,20 @@ I'm looking for roles in **AI/ML Engineering**, **Data Science**, and **Software
 
 ---
 
-## Projects
+## Featured Projects
 
 | Project | What it does | Stack |
 |---------|-------------|-------|
-| [AI Research Agent](https://github.com/chandana3105/research-agent-ai) | Autonomous agent that searches the web and writes cited research reports | LangGraph, Claude, Tavily, Streamlit |
+| [Autonomous AI Research Agent](https://github.com/chandana3105/research-agent-ai) | Multi-step LangGraph agent with tool calling to Tavily Search, persistent SQLite checkpointing with resume, and Slack alerts on completion. Switches between Claude, GPT-4o, Gemini and local Llama via Ollama | LangGraph, Claude, GPT-4o, Gemini, Ollama |
+| [Clinical Trial-Matching Agent](https://github.com/chandana3105/clinical-trial-match) | Matches patients to trial eligibility clauses with Pydantic-validated structured outputs that cite a patient fact for every clause, plus an independent second-model verifier benchmarked on 54 hand-labeled citations | Python, Claude API, Ollama, Pydantic, pytest |
+| [Graph-Based Predictive Maintenance](https://github.com/chandana3105/graph-predictive-maintenance) | GNN over an asset dependency graph that ranks fault risk, compared against rule-based maintenance policies in a Gym simulation | PyTorch Geometric, NetworkX, Gymnasium |
+| [AI-Powered Document Ingestion Pipeline](https://github.com/chandana3105/ai-document-ingestion) | Event-driven ingestion: FastAPI uploads, Kafka-backed workers that embed documents, and an MCP server giving LLM agents tool access to them | Python, Kafka, FastAPI, MCP, Chroma |
+
+## More Projects
+
+| Project | What it does | Stack |
+|---------|-------------|-------|
 | [RAG Document Assistant](https://github.com/chandana3105/rag-document-assistant) | Ask questions over your own documents using retrieval augmented generation | LangChain, FAISS, Python |
-| [AI Document Ingestion](https://github.com/chandana3105/ai-document-ingestion) | Pipeline for ingesting and processing documents with AI | Python, LangChain |
 | [Anomaly Detection](https://github.com/chandana3105/anomaly-detection) | Detecting anomalies in time series and tabular data | Python, scikit-learn |
 | [Store Sales Forecasting](https://github.com/chandana3105/store-sales-forecasting) | Forecasting retail sales using machine learning | Python, Pandas, scikit-learn |
 | [Intelligent Bistro](https://github.com/chandana3105/intelligent-bistro) | AI powered restaurant app with smart ordering | TypeScript, React Native |
