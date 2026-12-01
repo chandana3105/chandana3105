@@ -1,4 +1,4 @@
-# Hi, I'm Chandana 👋
+# Hi, I'm Chandana
 
 MS in Data Science at Arizona State University, building AI systems that actually do things. Agents that browse the web, pipelines that process documents, models that find patterns in messy data.
 
@@ -36,10 +36,10 @@ I'm looking for roles in **AI/ML Engineering**, **Data Science**, and **Software
 
 | Project | What it does | Stack |
 |---------|-------------|-------|
-| [Autonomous AI Research Agent](https://github.com/chandana3105/research-agent-ai) | Multi-step LangGraph agent with tool calling to Tavily Search, persistent SQLite checkpointing with resume, and Slack alerts on completion. Switches between Claude, GPT-4o, Gemini and local Llama via Ollama | LangGraph, Claude, GPT-4o, Gemini, Ollama |
-| [Clinical Trial-Matching Agent](https://github.com/chandana3105/clinical-trial-match) | Matches patients to trial eligibility clauses with Pydantic-validated structured outputs that cite a patient fact for every clause, plus an independent second-model verifier benchmarked on 54 hand-labeled citations | Python, Claude API, Ollama, Pydantic, pytest |
-| [Graph-Based Predictive Maintenance](https://github.com/chandana3105/graph-predictive-maintenance) | GNN over an asset dependency graph that ranks fault risk, compared against rule-based maintenance policies in a Gym simulation | PyTorch Geometric, NetworkX, Gymnasium |
-| [AI-Powered Document Ingestion Pipeline](https://github.com/chandana3105/ai-document-ingestion) | Event-driven ingestion: FastAPI uploads, Kafka-backed workers that embed documents, and an MCP server giving LLM agents tool access to them | Python, Kafka, FastAPI, MCP, Chroma |
+| [Autonomous AI Research Agent](https://github.com/chandana3105/research-agent-ai) | An agent that searches the web and writes cited reports. Runs can be resumed after a failure, and it sends a Slack message when a report is done. Works with Claude, GPT-4o, Gemini or a local Llama model | LangGraph, Tavily, Ollama |
+| [Clinical Trial-Matching Agent](https://github.com/chandana3105/clinical-trial-match) | Matches patients to clinical trial criteria, citing a patient fact for every criterion, with a second model that checks whether those citations really hold up | Python, Claude API, Ollama, Pydantic, pytest |
+| [Graph-Based Predictive Maintenance](https://github.com/chandana3105/graph-predictive-maintenance) | A graph neural network that ranks which connected machines are likely to fail, compared with rule-based maintenance in a simulated plant | PyTorch Geometric, NetworkX, Gymnasium |
+| [AI-Powered Document Ingestion Pipeline](https://github.com/chandana3105/ai-document-ingestion) | Uploaded documents go through Kafka to workers that index them, and an MCP server lets AI agents search and read them | Python, Kafka, FastAPI, MCP, Chroma |
 
 ## More Projects
 
